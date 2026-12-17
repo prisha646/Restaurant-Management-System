@@ -14,7 +14,6 @@ st.subheader("Welcome to Restaurant Admin Dashboard")
 
 st.success("Streamlit is working successfully!")
 
-import streamlit as st
 
 # Sidebar
 st.sidebar.title("🍽️ Restaurant")
