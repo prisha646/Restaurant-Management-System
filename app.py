@@ -16,12 +16,6 @@ st.success("Streamlit is working successfully!")
 
 import streamlit as st
 
-st.set_page_config(
-    page_title="Restaurant Management System",
-    page_icon="🍽️",
-    layout="wide"
-)
-
 # Sidebar
 st.sidebar.title("🍽️ Restaurant")
 st.sidebar.write("Management System")
