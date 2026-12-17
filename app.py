@@ -1197,11 +1197,14 @@ db_password = st.sidebar.text_input(
 if st.sidebar.button("Connect Database"):
     try:
         mydb = mysql.connector.connect(
-            host="localhost",
-            user="root",
-            password=db_password,
-            database="restaurant_management"
-        )
+          host=st.secrets["tidb"]["host"],
+          port=st.secrets["tidb"]["port"],
+          user=st.secrets["tidb"]["user"],
+          password=st.secrets["tidb"]["password"],
+          database=st.secrets["tidb"]["database"],
+          ssl_verify_cert=True,
+          ssl_verify_identity=True
+       )
 
         if mydb.is_connected():
             st.session_state["mydb"] = mydb
