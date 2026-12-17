@@ -1202,9 +1202,8 @@ if st.sidebar.button("Connect Database"):
           user=st.secrets["tidb"]["user"],
           password=st.secrets["tidb"]["password"],
           database=st.secrets["tidb"]["database"],
-          ssl_verify_cert=True,
-          ssl_verify_identity=True
-       )
+          ssl_ca="/etc/ssl/certs/ca-certificates.crt"
+        )
 
         if mydb.is_connected():
             st.session_state["mydb"] = mydb
